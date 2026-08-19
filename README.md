@@ -31,7 +31,7 @@
   "handle": "chujiamo",
   "class":  "一名命苦的 OIer o_o",
   "status": "learning &amp;&amp; building",
-  "motto":  "No bug is safe. No flag is forever."
+  "motto":  "风雨雪，见证我们的史诗"
 }</code></pre>
       <p>
         从算法题到 Python 小工具、网络实验和小游戏——<br />
@@ -51,17 +51,14 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=2DE2E6" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=FF2E88" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=7CFF6B" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&amp;logo=docker&amp;logoColor=2DE2E6" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=FF2E88" alt="Git" />
-  <img src="https://img.shields.io/badge/MakeCode_Arcade-0D1117?style=for-the-badge&amp;logo=microsoft&amp;logoColor=7CFF6B" alt="MakeCode Arcade" />
 </div>
 
 <br />
 
 ```text
-[ WEB ]  Python · JavaScript · TypeScript        [ OPS ]  Docker · Git
+[ WEB ]  Python · React · Astro                  [ OPS ]  Docker · Git
 [ OI  ]  Algorithms · Problem Solving            [ LAB ]  Security Experiments · Game Dev
 ```
 
@@ -70,9 +67,8 @@
 | ID | TARGET | INTEL | STACK | ACCESS |
 |:--:|:--|:--|:--|:--:|
 | `0x01` | **SSH Honeypot** | 带 HTTP 后台的 SSH 蜜罐 | `Python` `Docker` | [OPEN](https://github.com/chujiamo/ssh-honeypot) |
-| `0x02` | **Tank War** | 多人联机坦克大战 | `TypeScript` `MakeCode` | [PLAY](https://arcade.makecode.com/S75872-11045-41436-70908) |
-| `0x03` | **SCP-CN-468-J** | SCP 主题输入法实验 | `Python` | [OPEN](https://github.com/chujiamo/SCP-CN-468-J) |
-| `0x04` | **Useful Python Scripts** | 磁盘校验、macOS 清理等实用脚本 | `Python` | [OPEN](https://github.com/chujiamo/useful_python_scripts) |
+| `0x02` | **SCP-CN-468-J** | SCP 主题输入法实验 | `Python` | [OPEN](https://github.com/chujiamo/SCP-CN-468-J) |
+| `0x03` | **Useful Python Scripts** | 磁盘校验、macOS 清理等实用脚本 | `Python` | [OPEN](https://github.com/chujiamo/useful_python_scripts) |
 
 ## `root@github:~# ./telemetry --snapshot`
 
