@@ -74,15 +74,15 @@
 | `0x03` | **SCP-CN-468-J** | SCP 主题输入法实验 | `Python` | [OPEN](https://github.com/chujiamo/SCP-CN-468-J) |
 | `0x04` | **Useful Python Scripts** | 磁盘校验、macOS 清理等实用脚本 | `Python` | [OPEN](https://github.com/chujiamo/useful_python_scripts) |
 
-## `root@github:~# ./telemetry --live`
+## `root@github:~# ./telemetry --snapshot`
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=chujiamo&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;hide_border=false&amp;border_radius=10&amp;bg_color=05070D&amp;title_color=FF2E88&amp;text_color=E6EDF3&amp;icon_color=2DE2E6&amp;border_color=30363D&amp;ring_color=7CFF6B&amp;custom_title=SYSTEM%20TELEMETRY" alt="Chujiamo's GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chujiamo&amp;layout=compact&amp;langs_count=8&amp;hide_border=false&amp;border_radius=10&amp;bg_color=05070D&amp;title_color=FF2E88&amp;text_color=E6EDF3&amp;border_color=30363D&amp;custom_title=LANGUAGE%20DISTRIBUTION" alt="Language distribution across Chujiamo's public repositories" />
+  <img width="420" src="./assets/telemetry-stats.svg" alt="Chujiamo's GitHub statistics snapshot" />
+  <img width="420" src="./assets/telemetry-langs.svg" alt="Language distribution across Chujiamo's original public repositories" />
 </div>
 
 <div align="center">
-  <sub><samp>TELEMETRY NOTE // Language stats describe repositories, not proficiency.</samp></sub>
+  <sub><samp>SELF-HOSTED CACHE // Captured from GitHub API on 2026-08-19 · Language stats describe repositories, not proficiency.</samp></sub>
 </div>
 
 ## `root@github:~# ls -la ./flag_vault`

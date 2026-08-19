@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="200" viewBox="0 0 430 200" role="img" aria-labelledby="title desc">
+  <title id="title">Chujiamo language distribution</title>
+  <desc id="desc">Primary languages across 15 original repositories: TypeScript 7, Python 5, JavaScript 2, and other 1.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#05070d"/>
+      <stop offset="1" stop-color="#071116"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#2de2e6"/>
+      <stop offset="0.55" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#7cff6b"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#ff2e88" stroke-width="0.45" opacity="0.085"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: monospace; }
+    .name { fill: #e6edf3; font-size: 11px; font-weight: 700; }
+    .count { fill: #7d8590; font-size: 9px; }
+  </style>
+
+  <rect x="1" y="1" width="428" height="198" rx="11" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <rect x="8" y="8" width="414" height="184" rx="8" fill="url(#grid)"/>
+  <path d="M16 15H76M354 15H414" stroke="url(#line)" stroke-width="2"/>
+  <circle cx="27" cy="34" r="4" fill="#ff2e88" filter="url(#glow)"/>
+  <text x="39" y="39" fill="#2de2e6" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">LANGUAGE TRACE</text>
+  <text x="403" y="38" text-anchor="end" fill="#7cff6b" font-family="monospace" font-size="9" letter-spacing="1">15 ORIGINALS</text>
+  <path d="M22 53H408" stroke="#30363d"/>
+
+  <g filter="url(#glow)">
+    <rect x="27" y="69" width="173" height="10" rx="5" fill="#2de2e6"/>
+    <rect x="200" y="69" width="123" height="10" fill="#ff2e88"/>
+    <rect x="323" y="69" width="49" height="10" fill="#7cff6b"/>
+    <rect x="372" y="69" width="31" height="10" rx="5" fill="#7d8590"/>
+  </g>
+
+  <circle cx="33" cy="109" r="5" fill="#2de2e6"/>
+  <text class="name" x="46" y="113">TypeScript</text>
+  <text class="count" x="175" y="113" text-anchor="end">7 // 46.7%</text>
+
+  <circle cx="235" cy="109" r="5" fill="#ff2e88"/>
+  <text class="name" x="248" y="113">Python</text>
+  <text class="count" x="402" y="113" text-anchor="end">5 // 33.3%</text>
+
+  <circle cx="33" cy="143" r="5" fill="#7cff6b"/>
+  <text class="name" x="46" y="147">JavaScript</text>
+  <text class="count" x="175" y="147" text-anchor="end">2 // 13.3%</text>
+
+  <circle cx="235" cy="143" r="5" fill="#7d8590"/>
+  <text class="name" x="248" y="147">Other</text>
+  <text class="count" x="402" y="147" text-anchor="end">1 // 6.7%</text>
+
+  <text x="27" y="174" fill="#7d8590" font-family="monospace" font-size="9" letter-spacing="0.8">PRIMARY LANGUAGE / REPOSITORY</text>
+  <text x="403" y="174" text-anchor="end" fill="#ff2e88" font-family="monospace" font-size="9">2026.08.19</text>
+  <text x="215" y="188" text-anchor="middle" fill="#484f58" font-family="monospace" font-size="8" letter-spacing="1.2">FORKS EXCLUDED // CACHE: LOCAL</text>
+</svg>
