@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+  <title id="title">Chujiamo CTF operations console</title>
+  <desc id="desc">A neon terminal banner showing access granted for GitHub user chujiamo.</desc>
+
+  <!-- flag{you_found_the_render_layer} -->
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.54" stop-color="#0b0d17"/>
+      <stop offset="1" stop-color="#100811"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2de2e6"/>
+      <stop offset="0.52" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#7cff6b"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#2de2e6" stroke-width="0.55" opacity="0.13"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H1000" stroke="#ffffff" stroke-width="0.45" opacity="0.055"/>
+    </pattern>
+    <filter id="pinkGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="screen">
+      <rect x="18" y="18" width="964" height="324" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: monospace; }
+    .muted { fill: #7d8590; }
+    .cyan { fill: #2de2e6; }
+    .pink { fill: #ff2e88; }
+    .green { fill: #7cff6b; }
+    .blink { animation: blink 1.15s steps(2, end) infinite; }
+    .glitch-cyan { animation: glitch-cyan 4.8s steps(1, end) infinite; }
+    .glitch-pink { animation: glitch-pink 4.8s steps(1, end) infinite; }
+    .scanner { animation: scan 5.5s linear infinite; }
+    .orbit { transform-origin: 844px 190px; animation: orbit 12s linear infinite; }
+    .packet-a { animation: packet-a 3.8s ease-in-out infinite; }
+    .packet-b { animation: packet-b 3.8s 1.1s ease-in-out infinite; }
+
+    @keyframes blink { 0%, 46% { opacity: 1; } 47%, 100% { opacity: 0; } }
+    @keyframes glitch-cyan {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: .65; }
+      89% { transform: translate(-6px, 1px); opacity: .95; }
+      90% { transform: translate(7px, -1px); }
+      91% { transform: translate(-2px, 0); }
+      92% { transform: translate(0, 0); opacity: .65; }
+    }
+    @keyframes glitch-pink {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: .72; }
+      89% { transform: translate(5px, -1px); }
+      90% { transform: translate(-7px, 2px); opacity: 1; }
+      91% { transform: translate(3px, 0); }
+      92% { transform: translate(0, 0); opacity: .72; }
+    }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(400px); } }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes packet-a { 0%, 18% { transform: translateX(0); opacity: 0; } 32%, 72% { opacity: 1; } 86%, 100% { transform: translateX(210px); opacity: 0; } }
+    @keyframes packet-b { 0%, 18% { transform: translateX(0); opacity: 0; } 32%, 72% { opacity: 1; } 86%, 100% { transform: translateX(155px); opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .blink, .glitch-cyan, .glitch-pink, .scanner, .orbit, .packet-a, .packet-b { animation: none; }
+    }
+  </style>
+
+  <rect width="1000" height="360" rx="18" fill="#020309"/>
+  <rect x="8" y="8" width="984" height="344" rx="17" fill="url(#background)" stroke="#30363d" stroke-width="2"/>
+  <g clip-path="url(#screen)">
+    <rect x="18" y="18" width="964" height="324" fill="url(#grid)"/>
+    <rect x="18" y="18" width="964" height="324" fill="url(#scanlines)"/>
+    <rect class="scanner" x="18" y="-42" width="964" height="42" fill="url(#accent)" opacity="0.075"/>
+  </g>
+
+  <!-- terminal chrome -->
+  <circle cx="38" cy="37" r="5" fill="#ff4d6d"/>
+  <circle cx="56" cy="37" r="5" fill="#ffbd2e"/>
+  <circle cx="74" cy="37" r="5" fill="#7cff6b"/>
+  <text x="500" y="42" text-anchor="middle" font-size="12" letter-spacing="2" class="muted">CTF OPERATIONS CONSOLE // TTY-01</text>
+  <path d="M18 57H982" stroke="#30363d"/>
+
+  <!-- status strip -->
+  <rect x="49" y="73" width="187" height="25" rx="12.5" fill="#7cff6b" opacity="0.08" stroke="#7cff6b" stroke-opacity="0.42"/>
+  <circle class="blink" cx="65" cy="85.5" r="4" fill="#7cff6b" filter="url(#cyanGlow)"/>
+  <text x="78" y="90" font-size="12" font-weight="700" letter-spacing="1.4" class="green">ACCESS GRANTED</text>
+  <text x="690" y="90" font-size="11" letter-spacing="1" class="muted">SESSION: PUBLIC</text>
+  <text x="916" y="90" font-size="11" text-anchor="end" class="cyan">ONLINE</text>
+
+  <!-- glitch title -->
+  <text x="48" y="177" font-size="73" font-weight="900" letter-spacing="5" fill="#2de2e6" opacity="0.7" class="glitch-cyan">CHUJIAMO</text>
+  <text x="48" y="177" font-size="73" font-weight="900" letter-spacing="5" fill="#ff2e88" opacity="0.75" class="glitch-pink">CHUJIAMO</text>
+  <text x="48" y="177" font-size="73" font-weight="900" letter-spacing="5" fill="#e6edf3">CHUJIAMO</text>
+  <rect x="49" y="190" width="537" height="3" rx="1.5" fill="url(#accent)" filter="url(#cyanGlow)"/>
+  <text x="50" y="220" font-size="14" letter-spacing="2.5" class="pink">OIer // BUILDER // FLAG HUNTER</text>
+
+  <!-- live terminal output -->
+  <text x="50" y="257" font-size="14" class="cyan">chujiamo@github:~$</text>
+  <text x="235" y="257" font-size="14" fill="#e6edf3">./init_profile --mode ctf</text>
+  <text x="50" y="281" font-size="13" class="green">[+] identity verified</text>
+  <text x="243" y="281" font-size="13" class="green">[+] uplink stable</text>
+  <text x="411" y="281" font-size="13" class="pink">[?] next flag: unknown</text>
+  <text x="50" y="308" font-size="13" fill="#e6edf3">root@profile:/#</text>
+  <rect class="blink" x="181" y="296" width="9" height="15" fill="#2de2e6"/>
+
+  <!-- flag radar -->
+  <g>
+    <circle cx="844" cy="190" r="81" fill="#05070d" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="844" cy="190" r="59" fill="none" stroke="#2de2e6" stroke-opacity="0.24"/>
+    <circle cx="844" cy="190" r="35" fill="#ff2e88" fill-opacity="0.055" stroke="#ff2e88" stroke-opacity="0.6"/>
+    <path d="M763 190H925M844 109V271" stroke="#2de2e6" stroke-opacity="0.18"/>
+    <g class="orbit">
+      <circle cx="844" cy="190" r="70" fill="none" stroke="#ff2e88" stroke-width="2" stroke-dasharray="7 18" filter="url(#pinkGlow)"/>
+      <circle cx="844" cy="120" r="4" fill="#7cff6b"/>
+    </g>
+    <text x="844" y="181" text-anchor="middle" font-size="12" letter-spacing="2" class="muted">TARGET</text>
+    <text x="844" y="204" text-anchor="middle" font-size="20" font-weight="800" letter-spacing="2" class="pink" filter="url(#pinkGlow)">{FLAG}</text>
+    <text x="844" y="224" text-anchor="middle" font-size="10" letter-spacing="1" class="green">LOCKED</text>
+    <text x="844" y="291" text-anchor="middle" font-size="10" letter-spacing="1.5" class="muted">PORT 1337 // AES? NOPE.</text>
+  </g>
+
+  <!-- packet trace -->
+  <path d="M630 317H951" stroke="#30363d"/>
+  <rect class="packet-a" x="655" y="313" width="22" height="7" rx="3.5" fill="#2de2e6" filter="url(#cyanGlow)"/>
+  <rect class="packet-b" x="742" y="313" width="14" height="7" rx="3.5" fill="#ff2e88" filter="url(#pinkGlow)"/>
+  <text x="951" y="336" text-anchor="end" font-size="9" letter-spacing="1.6" class="muted">CAPTURE THE SIGNAL</text>
+
+  <!-- corner brackets -->
+  <path d="M18 93V18H93M907 18H982V93M18 267V342H93M907 342H982V267" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.75"/>
+</svg>
